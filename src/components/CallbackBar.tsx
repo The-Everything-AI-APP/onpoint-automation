@@ -4,10 +4,10 @@ export default function CallbackBar() {
       <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
         <span className="text-sm font-medium">Need help? Get a call back!</span>
         <a
-          href="tel:0402856783"
+          href="tel:1300268676"
           className="text-lg font-bold hover:text-accent transition-colors"
         >
-          Call 0402 856 783
+          Call 1300 268 676
         </a>
       </div>
     </div>

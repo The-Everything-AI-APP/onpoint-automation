@@ -52,8 +52,8 @@ export default function ContactSection() {
           </div>
           <div>
             <h6 className="text-sm uppercase tracking-widest mb-1 text-white/70">Phone</h6>
-            <a href="tel:0402856783" className="text-lg hover:text-accent transition-colors">
-              0402 856 783
+            <a href="tel:1300268676" className="text-lg hover:text-accent transition-colors">
+              1300 268 676
             </a>
           </div>
           <div className="space-y-1">

@@ -84,10 +84,10 @@ export default function FAQPage() {
               Contact Us
             </Link>
             <a
-              href="tel:0402856783"
+              href="tel:1300268676"
               className="inline-block border-2 border-white text-white hover:bg-white hover:text-accent font-bold uppercase text-sm px-8 py-4 rounded transition-colors"
             >
-              Call 0402 856 783
+              Call 1300 268 676
             </a>
           </div>
         </div>

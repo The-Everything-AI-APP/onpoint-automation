@@ -7,7 +7,7 @@ export function OrganizationSchema() {
     description:
       "Onpoint Automation is Newcastle and Hunter Valley's specialist Control4 smart home installer, delivering home automation, smart lighting, home theatre, security, and AV solutions.",
     url: "https://onpointautomation.vercel.app",
-    telephone: "+61402856783",
+    telephone: "1300 268 676",
     email: "admin@onpointautomation.com.au",
     logo: "https://onpointautomation.vercel.app/images/logo.png",
     image: "https://onpointautomation.vercel.app/images/hero-1.jpg",
